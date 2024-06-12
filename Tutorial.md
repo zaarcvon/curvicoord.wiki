@@ -1,4 +1,4 @@
-test_Here is a short tutorial on how to use **CurviCoord** plugin for data conversion from Cartesian to curvilinear coordinate system.
+Here is a short tutorial on how to use **CurviCoord** plugin for data conversion from Cartesian to curvilinear coordinate system.
 # Transformation
 ## Input data
 To perform the conversion, you need four initial layers - 
