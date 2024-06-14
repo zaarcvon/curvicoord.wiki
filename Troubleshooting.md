@@ -9,7 +9,7 @@ It happens when the bounding polygon is not properly dissected on two sides. Ple
 _Example of failed interpolation in certain parts of the regular points grid_ <br>
 The reason is an empty value (NaN) in the input points. Delete these points in the initial input file and repeat the transformation.
 
-* **After transformation all the grid and input points are not falling into bounding polygon and deleted**
+* **After transformation all the grid and input points are not falling into bounding polygon and deleted**<br>
 Probably, input files (polygon, points, centerline, etc.) were in different projections. They must be in the same projected coordinate system
 
 
