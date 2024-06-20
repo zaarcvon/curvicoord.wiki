@@ -2,10 +2,10 @@ Here is a short tutorial on how to use **CurviCoord** plugin for data conversion
 # Transformation
 ## Input data
 To perform the conversion, you need four initial layers - 
-* **Measurements** - point layer. The actual data that you'd like to interpolate in Curvilinear CRS for the next steps. 
+* **Input** - point layer. The actual data that you'd like to interpolate in Curvilinear CRS for the next steps. 
 * **Bounding polygon** - polygon layer. This polygon is used to determine the spatial extent of the curved body.
 * **Centerline** - polyline layer. The most important part of the algorithm.  This line is used as a reference line for the coordinate transformation. future S coordinate is along this line, and the future N coordinate is orthogonal to this line. 
-* **Regular point grid** - point layer. The points that will be used as grid cell centre points.
+* **Regular points grid** - point layer. The points that will be used as grid cell centre points.
 
 ![image](https://github.com/zaarcvon/curvicoord/assets/34241342/c9a14c95-1578-46f4-9cb5-383cf0fd23df)
 _Example of the four necessary layers_<br>
@@ -13,7 +13,7 @@ All the layers have to be in the same projected coordinate system.<br>
 The last three objects could be generated from the CurviCoord plugin with limited functionality.
 
 ## Processing workflow
-1. Specify the measurement points <br>
+1. Specify the measurement points layer as Input <br>
 ![image](https://github.com/zaarcvon/curvicoord/assets/34241342/38959a39-f0cc-424d-8172-5baf3ae04cd7)
 
 2. Specify bounding polygon. You could generate it using the right panel. It uses the QGIS _Concave hull (alpha shapes)_ processing algorithm with only one parameter - alpha (threshold).  <br>
