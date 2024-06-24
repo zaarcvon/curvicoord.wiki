@@ -12,5 +12,5 @@ The reason is an empty value (NaN) in the input points. Delete these points in t
 * **After transformation all the grid and input points are not falling into bounding polygon and deleted**<br>
 Probably, input files (polygon, points, centerline, etc.) were in different projections. They must be in the same projected coordinate system
 
-
-
+* **Centerline is not generated or generate empty layer**<br>
+In the plugin, we use a GRASS processing instrument called Voronoi polygons. This instrument sometimes has limited access to a temporary folder and cannot generate temporary files. It is worth trying to use the Voronoi polygon tool from the Processing toolbox directly and specify the output file instead of a temporary file.
